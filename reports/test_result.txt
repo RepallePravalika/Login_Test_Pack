@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.4, pytest-9.0.2, pluggy-1.6.0
+rootdir: C:\Users\Sunny\OneDrive\Desktop\pytest\LMS_PYTEST\WEEK-2\SEL2_LOGIN_TEST_PACK
+configfile: pytest.ini
+testpaths: tests
+plugins: html-4.2.0, metadata-3.1.1
+collected 5 items
+
+tests\test_login_empty.py .                                              [ 20%]
+tests\test_login_invalid.py ..                                           [ 60%]
+tests\test_login_valid.py .                                              [ 80%]
+tests\test_logout.py .                                                   [100%]
+
+======================== 5 passed in 99.22s (0:01:39) =========================
